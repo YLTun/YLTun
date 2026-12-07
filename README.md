@@ -2,7 +2,7 @@
 
 Postdoctoral researcher in the Networking Intelligence Laboratory at Kyung Hee University, South Korea.
 
-I work on federated learning and self-supervised learning: training models when data is private, spread across many devices, and those devices have limited memory and compute. Most recently, I worked on federated reinforcement learning for robot navigation in Isaac Lab. I am now starting to explore world models.
+I work on federated learning and self-supervised learning: training models on private data spread across many devices with limited memory and compute. Most recently, I worked on federated reinforcement learning for robot navigation in Isaac Lab. I am now starting to explore world models.
 
 **Selected repositories**
 
